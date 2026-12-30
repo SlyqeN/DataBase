@@ -77,6 +77,6 @@
   <text x="67" y="176" class="s" fill="#1b0e35" opacity=".65">Картотека студентов с UTF-8 поиском</text>
   <text x="65" y="174" class="s">Картотека студентов с UTF-8 поиском</text>
   <rect x="65" y="200" width="290" height="40" rx="12" fill="#223b68" fill-opacity=".88" stroke="#9ad1ff" stroke-opacity=".85" stroke-width="2"/>
-  <text x="210" y="226" text-anchor="middle" class="b">C++17 · Console</text>
+  <text x="210" y="226" text-anchor="middle" class="b">C++17 / Console</text>
 </g>
 </svg>
